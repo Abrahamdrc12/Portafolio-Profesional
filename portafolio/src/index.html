@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <title>Abraham Rodríguez · Ingeniero de Sistemas</title>
+  <base href="/">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portafolio de Abraham David Rodríguez Cumplido, Ingeniero de Sistemas en Montería, Colombia. Desarrollo web con Angular, Spring Boot, ciberseguridad e inteligencia artificial.">
+  <meta name="theme-color" content="#0f1b2d">
+  <link rel="icon" type="image/jpeg" href="assets/foto.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <script>
+    // Aplica el tema guardado antes de pintar para evitar parpadeos
+    try {
+      var t = localStorage.getItem('theme');
+      if (!t) t = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', t);
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <app-root></app-root>
+</body>
+</html>
